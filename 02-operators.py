@@ -9,7 +9,7 @@ num1 = num1 + 2
 num1 += 2
 
 print(total)
-print(10 / 2)
+print(f"{10 / 2:.2f}")
 print(f"the total is {total + pvp}")
 """
 Precedence:
