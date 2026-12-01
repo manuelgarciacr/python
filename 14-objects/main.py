@@ -1,9 +1,13 @@
+from vehicle import Vehicle
 from car import Car
 
+vehicle01: Vehicle = Vehicle("diesel", "blue", "kia", "rio")
 car01: Car = Car("diesel", 4, "blue", "kia", "rio")
 car02: Car = Car("gasoline", 4, "blue", "kia", "rio")
 car03: Car = Car("diesel", 2, "blue", "kia", "rio")
 car04: Car = Car("diesel", 4, "red", "kia", "rio")
+
+print(str(vehicle01))
 
 # print(car01.color)
 print(car01.getColor())
