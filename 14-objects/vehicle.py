@@ -1,4 +1,5 @@
 class Vehicle:
+    
     # Constructor
     def __init__(self, fuel: str, color: str, brand: str, model: str):
         self.__fuel = fuel
