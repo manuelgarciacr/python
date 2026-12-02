@@ -1,0 +1,22 @@
+try:
+    resultado = 10 / 0
+except ZeroDivisionError:
+    print("No se puede dividir por cero")
+except TypeError as e:
+    print(f"Tipo incorrecto: {e}")
+
+# else: se ejecuta solo si NO hubo excepción
+try:
+    valor = int("42")
+except ValueError:
+    print("No es un entero")
+else:
+    print(f"Valor: {valor}")  # ✅ se ejecuta
+
+# finally: SIEMPRE se ejecuta (con o sin excepción)
+try:
+    f = open("archivo.txt")
+except FileNotFoundError:
+    print("No encontrado")
+finally:
+    print("Bloque terminado")
